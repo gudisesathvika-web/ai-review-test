@@ -8,3 +8,5 @@ api:
   endpoint: https://api.example.com/v1
   key: sk-live-abcdef1234567890abcdef1234567890abcdef1234567890abcdef12345678
   timeout: 5000
+database:
+  password: admin123
